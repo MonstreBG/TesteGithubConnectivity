@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.paint.LinearGradient?>
+<?import javafx.scene.paint.Stop?>
+<?import javafx.scene.shape.Circle?>
+<?import javafx.scene.text.Font?>
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="556.0" prefWidth="782.0" style="-fx-background-color: #0b2d9c;" stylesheets="@../../style/inscrip.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <AnchorPane layoutX="-47.0" layoutY="33.0" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="535.0" prefWidth="802.0" style="-fx-background-color: white; -fx-background-radius: 19;">
+         <children>
+            <AnchorPane layoutX="427.0" layoutY="62.0" prefHeight="449.0" prefWidth="353.0">
+               <children>
+                  <Pane layoutX="-39.0" layoutY="-46.0" opacity="0.89" prefHeight="496.0" prefWidth="378.0" style="-fx-background-color: white;">
+                     <children>
+                        <Label layoutX="130.0" layoutY="25.0" prefHeight="43.0" prefWidth="123.0" text="inscription" textFill="#00218e">
+                           <font>
+                              <Font name="System Bold" size="24.0" />
+                           </font>
+                        </Label>
+                        <TextField fx:id="nom_util" layoutX="33.0" layoutY="114.0" prefHeight="43.0" prefWidth="317.0" promptText="        Nom d'utilisateur" styleClass="nametxt" stylesheets="@../../style/inscrip.css">
+                           <font>
+                              <Font size="16.0" />
+                           </font>
+                        </TextField>
+                        <PasswordField id="mot_passe" fx:id="mot_passe" layoutX="33.0" layoutY="250.0" prefHeight="43.0" prefWidth="317.0" promptText="        Mot-de -passe" style="-fx-background-color: aliceblue;" styleClass="nametxt">
+                           <font>
+                              <Font size="17.0" />
+                           </font>
+                        </PasswordField>
+                        <Button id="bt_inscription" fx:id="bt_inscription" layoutX="33.0" layoutY="320.0" mnemonicParsing="false" prefHeight="43.0" prefWidth="317.0" styleClass="bt_inscrip" text="inscription" textFill="#fffefe">
+                           <font>
+                              <Font name="System Bold" size="18.0" />
+                           </font>
+                        </Button>
+                        <TextField fx:id="prenom_utli" layoutX="33.0" layoutY="179.0" prefHeight="43.0" prefWidth="317.0" promptText="        Email" styleClass="nametxt">
+                           <font>
+                              <Font size="16.0" />
+                           </font>
+                        </TextField>
+                        <Label layoutX="38.0" layoutY="78.0" prefHeight="27.0" prefWidth="317.0" text="Veuiller remplire les informations demander pour le compte" />
+                        <Label layoutX="71.0" layoutY="473.0" prefHeight="19.0" prefWidth="132.0" text="compte deja existant ?">
+                           <font>
+                              <Font size="13.0" />
+                           </font></Label>
+                        <Separator layoutX="40.0" layoutY="384.0" prefHeight="3.0" prefWidth="132.0" style="-fx-background-color: black;" />
+                        <Label layoutX="179.0" layoutY="375.0" prefHeight="17.0" prefWidth="21.0" text="Or" />
+                        <Separator layoutX="203.0" layoutY="382.0" prefHeight="3.0" prefWidth="132.0" style="-fx-background-color: black;" />
+                        <Button id="bt_inscription" fx:id="bt_inscription1" layoutX="31.0" layoutY="404.0" mnemonicParsing="false" prefHeight="43.0" prefWidth="317.0" style="-fx-background-color: white; -fx-border-color: blue; -fx-border-radius: 19;" text="Connexion">
+                           <font>
+                              <Font name="System Bold" size="18.0" />
+                           </font>
+                        </Button>
+                        <Label layoutX="203.0" layoutY="468.0" prefHeight="27.0" prefWidth="99.0" styleClass="txt_connex" text="ce connecte" textFill="#1a21ff">
+                           <font>
+                              <Font size="16.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </Pane>
+               </children>
+            </AnchorPane>
+            <Circle layoutX="123.0" layoutY="213.0" radius="277.0" strokeLineCap="BUTT" strokeLineJoin="BEVEL" strokeType="OUTSIDE" strokeWidth="0.75">
+               <fill>
+                  <LinearGradient endX="1.0" endY="1.0" startX="0.8522727272727273" startY="0.35984848484848486">
+                     <stops>
+                        <Stop>
+                           <color>
+                              <Color red="0.04270000010728836" green="0.17521408200263977" blue="0.6100000143051147" />
+                           </color>
+                        </Stop>
+                        <Stop offset="1.0">
+                           <color>
+                              <Color red="0.04313725605607033" green="0.1764705926179886" blue="0.6117647290229797" />
+                           </color>
+                        </Stop>
+                     </stops>
+                  </LinearGradient>
+               </fill>
+               <stroke>
+                  <LinearGradient endX="1.0" endY="1.0">
+                     <stops>
+                        <Stop>
+                           <color>
+                              <Color red="0.04270000010728836" green="0.17521408200263977" blue="0.6100000143051147" />
+                           </color>
+                        </Stop>
+                        <Stop offset="0.22341857335127857">
+                           <color>
+                              <Color red="0.04270000010728836" green="0.17521408200263977" blue="0.6100000143051147" />
+                           </color>
+                        </Stop>
+                        <Stop offset="0.43203230148048444">
+                           <color>
+                              <Color red="0.2301754355430603" green="0.2301754355430603" blue="0.5052631497383118" />
+                           </color>
+                        </Stop>
+                        <Stop offset="1.0">
+                           <color>
+                              <Color red="0.2301754355430603" green="0.2301754355430603" blue="0.5052631497383118" />
+                           </color>
+                        </Stop>
+                     </stops>
+                  </LinearGradient>
+               </stroke>
+            </Circle>
+            <Circle layoutX="83.0" layoutY="483.0" radius="100.0" strokeLineCap="BUTT" strokeLineJoin="BEVEL" strokeType="OUTSIDE" strokeWidth="0.75">
+               <fill>
+                  <LinearGradient endX="1.0" endY="1.0">
+                     <stops>
+                        <Stop>
+                           <color>
+                              <Color red="0.04270000010728836" green="0.17521408200263977" blue="0.6100000143051147" />
+                           </color>
+                        </Stop>
+                        <Stop offset="1.0">
+                           <color>
+                              <Color red="0.2777777910232544" green="0.03703703731298447" blue="1.0" />
+                           </color>
+                        </Stop>
+                     </stops>
+                  </LinearGradient>
+               </fill>
+               <stroke>
+                  <LinearGradient endX="1.0" endY="1.0">
+                     <stops>
+                        <Stop>
+                           <color>
+                              <Color red="0.04270000010728836" green="0.17521408200263977" blue="0.6100000143051147" />
+                           </color>
+                        </Stop>
+                        <Stop offset="0.22341857335127857">
+                           <color>
+                              <Color red="0.04270000010728836" green="0.17521408200263977" blue="0.6100000143051147" />
+                           </color>
+                        </Stop>
+                        <Stop offset="0.43203230148048444">
+                           <color>
+                              <Color red="0.2301754355430603" green="0.2301754355430603" blue="0.5052631497383118" />
+                           </color>
+                        </Stop>
+                        <Stop offset="1.0">
+                           <color>
+                              <Color red="0.2301754355430603" green="0.2301754355430603" blue="0.5052631497383118" />
+                           </color>
+                        </Stop>
+                     </stops>
+                  </LinearGradient>
+               </stroke>
+            </Circle>
+            <Circle layoutX="291.0" layoutY="395.0" radius="79.0" strokeLineCap="BUTT" strokeLineJoin="BEVEL" strokeType="OUTSIDE" strokeWidth="0.75">
+               <fill>
+                  <LinearGradient endX="1.0" endY="1.0">
+                     <stops>
+                        <Stop>
+                           <color>
+                              <Color red="0.04270000010728836" green="0.17521408200263977" blue="0.6100000143051147" />
+                           </color>
+                        </Stop>
+                        <Stop offset="1.0">
+                           <color>
+                              <Color red="0.2777777910232544" green="0.03703703731298447" blue="1.0" />
+                           </color>
+                        </Stop>
+                     </stops>
+                  </LinearGradient>
+               </fill>
+               <stroke>
+                  <LinearGradient endX="1.0" endY="1.0">
+                     <stops>
+                        <Stop>
+                           <color>
+                              <Color red="0.04270000010728836" green="0.17521408200263977" blue="0.6100000143051147" />
+                           </color>
+                        </Stop>
+                        <Stop offset="0.22341857335127857">
+                           <color>
+                              <Color red="0.04270000010728836" green="0.17521408200263977" blue="0.6100000143051147" />
+                           </color>
+                        </Stop>
+                        <Stop offset="0.43203230148048444">
+                           <color>
+                              <Color red="0.2301754355430603" green="0.2301754355430603" blue="0.5052631497383118" />
+                           </color>
+                        </Stop>
+                        <Stop offset="1.0">
+                           <color>
+                              <Color red="0.2301754355430603" green="0.2301754355430603" blue="0.5052631497383118" />
+                           </color>
+                        </Stop>
+                     </stops>
+                  </LinearGradient>
+               </stroke>
+            </Circle>
+            <AnchorPane layoutX="71.0" layoutY="126.0" prefHeight="146.0" prefWidth="305.0">
+               <children>
+                  <Label layoutX="-12.0" layoutY="26.0" prefHeight="46.0" prefWidth="181.0" text="BIENVENUE " textFill="WHITE">
+                     <font>
+                        <Font name="System Bold" size="31.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="-12.0" layoutY="60.0" prefHeight="44.0" prefWidth="333.0" text="Sur Notre Application de gestion" textFill="WHITE">
+                     <font>
+                        <Font name="System Bold" size="21.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="-12.0" layoutY="92.0" prefHeight="40.0" prefWidth="99.0" text="de Stock" textFill="WHITE">
+                     <font>
+                        <Font name="System Bold" size="24.0" />
+                     </font>
+                  </Label>
+               </children>
+            </AnchorPane>
+         </children>
+      </AnchorPane>
+      <Circle layoutX="772.0" layoutY="560.0" radius="78.0" strokeLineCap="BUTT" strokeLineJoin="BEVEL" strokeType="OUTSIDE">
+         <fill>
+            <LinearGradient endX="1.0" endY="1.0">
+               <stops>
+                  <Stop>
+                     <color>
+                        <Color red="0.04270000010728836" green="0.17521408200263977" blue="0.6100000143051147" />
+                     </color>
+                  </Stop>
+                  <Stop offset="1.0">
+                     <color>
+                        <Color red="0.2777777910232544" green="0.03703703731298447" blue="1.0" />
+                     </color>
+                  </Stop>
+               </stops>
+            </LinearGradient>
+         </fill>
+         <stroke>
+            <LinearGradient endX="1.0" endY="1.0">
+               <stops>
+                  <Stop>
+                     <color>
+                        <Color red="0.04270000010728836" green="0.17521408200263977" blue="0.6100000143051147" />
+                     </color>
+                  </Stop>
+                  <Stop offset="0.22341857335127857">
+                     <color>
+                        <Color red="0.04270000010728836" green="0.17521408200263977" blue="0.6100000143051147" />
+                     </color>
+                  </Stop>
+                  <Stop offset="0.43203230148048444">
+                     <color>
+                        <Color red="0.2301754355430603" green="0.2301754355430603" blue="0.5052631497383118" />
+                     </color>
+                  </Stop>
+                  <Stop offset="1.0">
+                     <color>
+                        <Color red="0.2301754355430603" green="0.2301754355430603" blue="0.5052631497383118" />
+                     </color>
+                  </Stop>
+               </stops>
+            </LinearGradient>
+         </stroke>
+      </Circle>
+   </children>
+</Pane>

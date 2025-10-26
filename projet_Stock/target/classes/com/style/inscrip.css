@@ -1,0 +1,14 @@
+.nametxt{
+ -fx-background-radius:19px;
+ -fx-border-radius:19px;
+ -fx-border-color: blue;
+ -fx-border-width:1px;
+}
+.bt_inscrip{
+ -fx-background-color: #0b2d9c;
+    -fx-background-radius:19px;
+}
+/*.txt_connex{
+  -fx-background-color:transparent;
+  -fx-border:none;
+}*/
